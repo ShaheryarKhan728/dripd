@@ -1,0 +1,888 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "t_shirt",
+      "label": "T-shirt",
+      "role": "top",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 1,
+      "trailing_hem": false
+    },
+    {
+      "id": "shirt",
+      "label": "Shirt",
+      "role": "top",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "office_shirt",
+      "label": "Office shirt",
+      "role": "top",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "polo",
+      "label": "Polo",
+      "role": "top",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "henley",
+      "label": "Henley",
+      "role": "top",
+      "culture": "western",
+      "wardrobes": [
+        "menswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "waffle_knit",
+      "label": "Waffle knit",
+      "role": "top",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "top",
+      "label": "Top",
+      "role": "top",
+      "culture": "western",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "blouse",
+      "label": "Blouse",
+      "role": "top",
+      "culture": "western",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "sweater",
+      "label": "Sweater",
+      "role": "top",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "hoodie",
+      "label": "Hoodie",
+      "role": "top",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 1,
+      "trailing_hem": false
+    },
+    {
+      "id": "kameez",
+      "label": "Kameez",
+      "role": "top",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "kurta",
+      "label": "Kurta",
+      "role": "top",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "kurti",
+      "label": "Kurti",
+      "role": "top",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "short_kurti",
+      "label": "Short kurti",
+      "role": "top",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "choli",
+      "label": "Choli",
+      "role": "top",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 4,
+      "trailing_hem": false
+    },
+    {
+      "id": "jeans",
+      "label": "Jeans",
+      "role": "bottom",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 1,
+      "trailing_hem": false
+    },
+    {
+      "id": "baggy_jeans",
+      "label": "Baggy jeans",
+      "role": "bottom",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 1,
+      "trailing_hem": false
+    },
+    {
+      "id": "trousers",
+      "label": "Trousers",
+      "role": "bottom",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "baggy_trousers",
+      "label": "Baggy trousers",
+      "role": "bottom",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "dress_pants",
+      "label": "Dress pants",
+      "role": "bottom",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 4,
+      "trailing_hem": false
+    },
+    {
+      "id": "chinos",
+      "label": "Chinos",
+      "role": "bottom",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "shorts",
+      "label": "Shorts",
+      "role": "bottom",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 1,
+      "trailing_hem": false
+    },
+    {
+      "id": "skirt",
+      "label": "Skirt",
+      "role": "bottom",
+      "culture": "western",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "shalwar",
+      "label": "Shalwar",
+      "role": "bottom",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "churidar",
+      "label": "Churidar",
+      "role": "bottom",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "cigarette_pants",
+      "label": "Cigarette pants",
+      "role": "bottom",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "desi_trouser",
+      "label": "Trouser (desi cut)",
+      "role": "bottom",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "sharara",
+      "label": "Sharara",
+      "role": "bottom",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 4,
+      "trailing_hem": true
+    },
+    {
+      "id": "gharara",
+      "label": "Gharara",
+      "role": "bottom",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 4,
+      "trailing_hem": true
+    },
+    {
+      "id": "lehenga_skirt",
+      "label": "Lehenga skirt",
+      "role": "bottom",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 5,
+      "trailing_hem": true
+    },
+    {
+      "id": "dhoti_shalwar",
+      "label": "Dhoti shalwar",
+      "role": "bottom",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "dress",
+      "label": "Dress",
+      "role": "one_piece",
+      "culture": "western",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "jumpsuit",
+      "label": "Jumpsuit",
+      "role": "one_piece",
+      "culture": "western",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "saree",
+      "label": "Saree",
+      "role": "one_piece",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 4,
+      "trailing_hem": true
+    },
+    {
+      "id": "anarkali",
+      "label": "Anarkali",
+      "role": "one_piece",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 4,
+      "trailing_hem": true
+    },
+    {
+      "id": "maxi",
+      "label": "Maxi",
+      "role": "one_piece",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": true
+    },
+    {
+      "id": "abaya",
+      "label": "Abaya",
+      "role": "one_piece",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "blazer",
+      "label": "Blazer",
+      "role": "layer",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 4,
+      "trailing_hem": false
+    },
+    {
+      "id": "jacket",
+      "label": "Jacket",
+      "role": "layer",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "coat",
+      "label": "Coat",
+      "role": "layer",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "cardigan",
+      "label": "Cardigan",
+      "role": "layer",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "waistcoat",
+      "label": "Waistcoat",
+      "role": "layer",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "prince_coat",
+      "label": "Prince coat",
+      "role": "layer",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear"
+      ],
+      "default_formality": 5,
+      "trailing_hem": false
+    },
+    {
+      "id": "sherwani",
+      "label": "Sherwani",
+      "role": "layer",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear"
+      ],
+      "default_formality": 5,
+      "trailing_hem": false
+    },
+    {
+      "id": "shawl",
+      "label": "Shawl",
+      "role": "layer",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "chadar",
+      "label": "Chadar",
+      "role": "layer",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "scarf",
+      "label": "Scarf",
+      "role": "drape",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "dupatta",
+      "label": "Dupatta",
+      "role": "drape",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "stole",
+      "label": "Stole",
+      "role": "drape",
+      "culture": "any",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "hijab",
+      "label": "Hijab",
+      "role": "drape",
+      "culture": "any",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "trainers",
+      "label": "Trainers",
+      "role": "shoes",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 1,
+      "trailing_hem": false
+    },
+    {
+      "id": "loafers",
+      "label": "Loafers",
+      "role": "shoes",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "oxfords",
+      "label": "Oxfords",
+      "role": "shoes",
+      "culture": "western",
+      "wardrobes": [
+        "menswear"
+      ],
+      "default_formality": 4,
+      "trailing_hem": false
+    },
+    {
+      "id": "boots",
+      "label": "Boots",
+      "role": "shoes",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "heels",
+      "label": "Heels",
+      "role": "shoes",
+      "culture": "western",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 4,
+      "trailing_hem": false
+    },
+    {
+      "id": "sandals",
+      "label": "Sandals",
+      "role": "shoes",
+      "culture": "any",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 1,
+      "trailing_hem": false
+    },
+    {
+      "id": "khussa",
+      "label": "Khussa",
+      "role": "shoes",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 4,
+      "trailing_hem": false
+    },
+    {
+      "id": "peshawari_chappal",
+      "label": "Peshawari chappal",
+      "role": "shoes",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "kolhapuri",
+      "label": "Kolhapuri",
+      "role": "shoes",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "watch",
+      "label": "Watch",
+      "role": "extra",
+      "culture": "any",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "bag",
+      "label": "Bag",
+      "role": "extra",
+      "culture": "any",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 2,
+      "trailing_hem": false
+    },
+    {
+      "id": "belt",
+      "label": "Belt",
+      "role": "extra",
+      "culture": "western",
+      "wardrobes": [
+        "menswear",
+        "womenswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "tie",
+      "label": "Tie",
+      "role": "extra",
+      "culture": "western",
+      "wardrobes": [
+        "menswear"
+      ],
+      "default_formality": 4,
+      "trailing_hem": false
+    },
+    {
+      "id": "jewellery_set",
+      "label": "Jewellery set",
+      "role": "extra",
+      "culture": "desi",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 5,
+      "trailing_hem": false
+    },
+    {
+      "id": "clutch",
+      "label": "Clutch",
+      "role": "extra",
+      "culture": "any",
+      "wardrobes": [
+        "womenswear"
+      ],
+      "default_formality": 4,
+      "trailing_hem": false
+    },
+    {
+      "id": "topi",
+      "label": "Topi",
+      "role": "extra",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear"
+      ],
+      "default_formality": 3,
+      "trailing_hem": false
+    },
+    {
+      "id": "turban",
+      "label": "Turban",
+      "role": "extra",
+      "culture": "desi",
+      "wardrobes": [
+        "menswear"
+      ],
+      "default_formality": 4,
+      "trailing_hem": false
+    }
+  ],
+  "colours": [
+    "black",
+    "white",
+    "off_white",
+    "grey",
+    "navy",
+    "blue",
+    "light_blue",
+    "teal",
+    "green",
+    "olive",
+    "mint",
+    "yellow",
+    "mustard",
+    "orange",
+    "peach",
+    "red",
+    "maroon",
+    "pink",
+    "magenta",
+    "purple",
+    "lilac",
+    "brown",
+    "beige",
+    "camel",
+    "gold",
+    "silver"
+  ],
+  "patterns": [
+    "solid",
+    "striped",
+    "checked",
+    "floral",
+    "printed",
+    "paisley",
+    "geometric",
+    "polka_dot",
+    "animal_print",
+    "embroidered_motif",
+    "block_print",
+    "tie_dye"
+  ],
+  "fabrics": [
+    "lawn",
+    "cotton",
+    "khaddar",
+    "karandi",
+    "linen",
+    "chiffon",
+    "silk",
+    "velvet",
+    "denim",
+    "wool",
+    "jersey",
+    "polyester",
+    "leather",
+    "suede",
+    "organza",
+    "net"
+  ],
+  "embroidery": [
+    "none",
+    "light",
+    "heavy"
+  ],
+  "seasons": [
+    "summer",
+    "monsoon",
+    "winter",
+    "spring_autumn"
+  ],
+  "fits": [
+    "slim",
+    "regular",
+    "relaxed",
+    "oversized"
+  ],
+  "sleeves": [
+    "sleeveless",
+    "short",
+    "elbow",
+    "three_quarter",
+    "full"
+  ],
+  "dress_codes": [
+    "home",
+    "casual",
+    "beach_casual",
+    "university",
+    "school",
+    "smart_casual",
+    "business_casual",
+    "jummah",
+    "office",
+    "formal"
+  ],
+  "occasions": [
+    "eid",
+    "chaand_raat",
+    "dholki",
+    "mehndi",
+    "baraat",
+    "walima",
+    "nikah",
+    "funeral",
+    "christmas",
+    "new_year",
+    "wedding",
+    "diwali",
+    "prom",
+    "party"
+  ]
+}
