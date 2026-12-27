@@ -32,7 +32,8 @@ python -m venv .venv && .venv/bin/pip install -e '.[dev]'
 .venv/bin/pytest
 ```
 
-To run the real models (needs a CUDA GPU for sensible speed; BiRefNet alone takes about 18 s a photo on CPU):
+To run the real models (needs a CUDA GPU for sensible speed: on a 4-core CPU, BiRefNet takes about 18 s a photo
+and Florence-2 about 8 s, and all three models together need more than 15 GB of RAM):
 
 ```bash
 .venv/bin/pip install -e '.[models]'

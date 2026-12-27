@@ -12,8 +12,8 @@ change a model.
 | FastAPI, Uvicorn, Pydantic, httpx, PyJWT, NumPy, Pillow | AI service | MIT / BSD / HPND | OK |
 | rembg | Runs the background-removal model | MIT | OK |
 | BiRefNet (`birefnet-general` ONNX, downloaded from rembg's GitHub releases) | Background removal | MIT | Weights MIT per the BiRefNet repo: confirm |
-| Florence-2 (`microsoft/Florence-2-large`) | Finding several garments in one selfie | MIT | Weights MIT on the model card: confirm |
-| FashionCLIP (`patrickjohncyh/fashion-clip`) | Tags and embeddings | Code MIT | **Weights: check the model card before launch.** Fallback: Marqo FashionSigLIP (Apache 2.0) |
+| Florence-2 (`florence-community/Florence-2-large`, Microsoft's weights for Transformers' built-in Florence-2) | Finding several garments in one selfie | MIT | Model card: MIT (checked 27 Dec 2026) |
+| FashionCLIP (`patrickjohncyh/fashion-clip`) | Tags and embeddings | MIT | Model card: MIT (checked 27 Dec 2026). It was fine-tuned on Farfetch product data; have a lawyer read the card before launch. Alternative: Marqo FashionSigLIP, model card Apache 2.0 |
 | Transformers, PyTorch, timm | Run the models | Apache 2.0 / BSD | OK |
 | MET Norway Locationforecast | Weather | Data CC BY 4.0 | OK with credit ("Weather data from MET Norway", shown on Today and in Settings) and an identifying User-Agent |
 
